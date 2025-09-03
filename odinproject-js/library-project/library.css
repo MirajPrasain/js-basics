@@ -1,0 +1,48 @@
+.newBook, .showBook { 
+  color :white;
+  font-family: Tahoma;
+
+  background: linear-gradient(purple, blue) padding-box;
+  border-radius: 12px;
+  border: 2px solid transparent;
+
+  height:30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  margin-top: 200px;
+
+}
+
+/* this is the modal screen */
+.modal { 
+  display:none; 
+  
+  position:fixed; 
+  top: 0;
+  left: 0; 
+  width: 100%;
+  height: 100%;
+
+
+  background-color: aqua;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContent { 
+  background-color: lightblue;
+  position:relative;
+}
+
+.crossButton { 
+  position: absolute; 
+  top: 0; 
+  right: 0; 
+}
+
+.bookCard { 
+  border-color:blue;
+}
