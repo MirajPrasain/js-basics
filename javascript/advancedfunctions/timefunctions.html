@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script> 
+  //setTimeout
+    setTimeout(function () { 
+    console.log("Appears after") }, 1000) //Appears after 1s = 1000s 
+
+    console.log("Appears Before")
+
+  //SetInterval 
+    function greet(name) { 
+      console.log(`Hello! How are you ${name}`)
+    }
+
+    setInterval(greet, 3000, "Miraj") // function comes every 3s 
+
+
+   //Both set functions return an id. pass this id to clearInterval/Timeout function to stop the timeout 
+
+    function farewell(name)  {
+      console.log(`See ya, Bye ${name}`)
+    }
+
+    const stopIntervalid = setInterval(farewell, 5000, "Miraj")
+    
+    document.body.addEventListener("keydown", function(event){ 
+      if (event.key === "Enter") { 
+        clearInterval(stopIntervalid)
+      }
+    })
+ 
+    
+  </script>
+</body>
+</html>

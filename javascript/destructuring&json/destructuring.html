@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+  const course = { 
+    name :  "js chai aur code", 
+    price: 999, 
+    Instructor: "hitesh"
+  }
+  
+   const {Instructor: thisone} = course 
+   console.log(thisone)
+  
+  // The code below gives error as it is slightly different for objects
+  //  const person = { name: 'John', age: '25', country: 'USA' } 
+  
+  //  const { n, a, s} = person 
+  
+  //  console.log(n)
+  //  console.log(a) 
+  //  console.log(s)
+
+const person = { name: 'John', age: '25', country: 'USA' };
+
+const { name: n, age: a, country: s } = person;  //for objects use property as keys and assign to alias variables, { key: var }
+// the above code translates to: 
+// const { name: n, age: a, country: s } = { name: 'John', age: '25', country: 'USA' };
+
+console.log(n); // Output: John
+console.log(a); // Output: 25
+console.log(s); // Output: USA
+
+
+  
+  </script> 
+   
+</body>
+</html>

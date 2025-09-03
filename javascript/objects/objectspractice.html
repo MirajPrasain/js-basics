@@ -1,0 +1,48 @@
+<script> 
+    const basketball = { 
+      price : 20.95, 
+      ['delivery-date'] : "3rd November 2024 ", 
+      'delivery-time' : "3:35pm", 
+    }
+
+  console.log(basketball)
+  console.log(basketball.price)
+
+
+  basketball.price = 25.6  //Updating price
+  console.log(basketball.price) 
+
+  console.log(basketball['delivery-date'])
+  console.log(basketball['delivery-time'])
+
+</script> 
+
+
+<script> 
+    const product1 =  {
+      name : "Shoes", 
+      price : '45'
+    }
+
+    const product2 = { 
+      name: 'socks', 
+      price: '5'
+    }
+  
+  console.log(product1)
+  console.log(product2)
+
+  function compareprices(product_one,product_two){
+    if (product_one.price > product_two.price) {
+      console.log(`The cheaper product is ${product_one.name} and it costs ${product_one.price}`); 
+    } else { 
+      console.log(`The cheaper product is ${product_two.name} and it costs ${product_two.price}`); 
+
+    } 
+  } 
+
+
+compareprices(product1,product2)
+
+</script> 
+

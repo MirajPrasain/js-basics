@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+//Using callback with different function syntaxes. 
+//Main functions 
+//1.) Using normal function syntax
+function calculatee(a, b, operation)  { 
+  console.log(operation(a,b))
+}
+//2.)Using anynymous function & assigning it to a variable
+const calculate = (a, b, operation) => { 
+  console.log(operation(a,b) )
+}
+
+
+//Callback functions
+//1.)Normal function syntax
+function multiplication(a,b) { 
+  return a * b
+}
+
+calculate(3,5, multiplication)
+calculatee(3,5, multiplication)
+
+//2.)Using anonymous function 
+
+const subtraction = (a,b) => { 
+  return a - b
+}
+//or write const subtraction = (a, b) => a - b
+
+calculate(3,5, subtraction) 
+calculatee(3,5, subtraction)
+
+//Directly writing anonymous function without name
+
+calculate(3,5, (a,b)=> {  //can write function(a,b) as well
+  return a + b 
+} )
+
+
+
+//Some built in callback methods
+//1.).find(callbackfunction) the callbackfuction works as a condition
+const thisarray = [4,1,6,-2,-5,3,2,-8,6,7]
+
+const firstneg = (num) => {  //declaring anonymous function that defines the condition for .find()
+  return num < 0
+}
+
+const result = thisarray.find(firstneg)
+
+//2.)findIndex(cbf) cbf i.e callbackfuntion
+const result2  = thisarray.findIndex(firstneg)
+
+//2.)forEach(cbf) cbf can be directly defined inside the bracket or defined elsewhere and the function name/anonymoys function's variable name can be written as cbf
+const display = (num,index) => { 
+  console.log('Number , Index', num, index)
+}
+
+thisarray.forEach(display)
+
+//3.) map(cbf)
+const newArray = thisarray.map(num => num * 0);
+console.log(newArray); // Output: [0, 0, 0, 0, 0]
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+  body{ 
+  margin-top:340px;
+   display: flex;
+   justify-content: center; 
+   align-items: center;
+  }
+  </style>
+</head>
+<body>
+  <label>Enter creator name</label>
+  <input type="text" class="yt-channel">
+
+  <script>
+    // Select the input element
+    const channelinput = document.querySelector('.yt-channel');
+
+    // Add an event listener for the keydown event
+    channelinput.addEventListener('keydown', function (event) {
+      if (event.key === "Enter") {
+        //event.preventDefault(); // Prevent default form behavior
+        verifychannel(); // Call the verifychannel function
+      }
+    });
+
+    function verifychannel() {
+      let url = ""; // Initialize the URL variable
+
+      // Check the input value and set the appropriate URL
+      if (channelinput.value.toLowerCase() === "ishowspeed") {
+        url = "https://www.youtube.com/watch?v=NM5J_comS1o";
+      } else if (channelinput.value.toLowerCase() === "mrbeast") {
+        url = "https://youtube.com/shorts/cKfo79NPkFY?si=iyf2FEfkQ9e18MUq";
+      } else if (channelinput.value.toLowerCase() === "ksi") {
+        url = "https://www.youtube.com/watch?v=At8v_Yc044Y";
+      } else {
+        url = "https://www.youtube.com"; // Default URL
+      }
+
+      // Redirect to the appropriate URL
+      window.location.href = url;
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+    //Using constructors
+    // function product(name, price) {
+    //   this.name = name; 
+    //   this.price = price; 
+
+    //   this.userreviwes = function() {
+    //     console.log('people love the !'); 
+    //   }
+    // }
+
+    // product1 = new product('iphone', 1200)
+    // console.log(product1.name); 
+    // console.log(product1.price);
+    // product1.userreviwes(); 
+
+    
+    function product(name,price) { 
+      return { 
+
+      name: name, 
+      price: price, 
+      
+      userreviews() { 
+        review = `People love this ${this.name}`;  
+        return review } 
+    };
+  }
+
+  product1 = product('iphone', 1200);  //Creating an instance product1 to access properties and methods
+  console.log(product1.name); //accessing property 
+  console.log(product1.price);
+  console.log(product1.userreviews()); //accessing method
+
+
+  //Using shorthand property to reduce redundant variables
+
+  function product(name, price) { 
+    return { 
+     name, 
+     price, 
+
+     userreviews() { 
+      return `People love the ${this.name}`
+     }
+    }
+  }
+  
+
+  product2 = product('samsung', 1400)
+  console.log(product2.name)
+  console.log(product2.price)
+  console.log(product2.userreviews())
+
+  </script>
+
+</body>
+</html>

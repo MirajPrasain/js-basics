@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Creating A Simple API fetch</h1>
+
+<script> 
+// Using async and await
+async function getData() { 
+  try {
+    let response = await fetch('https://jsonplaceholder.typicode.com/todos/1');
+    let data = await response.json();
+    console.log('API has been fetched', data);
+  } catch (error) {
+    console.error('API fetch failed:', error);
+  }
+}
+
+getData()
+
+//using Promises. Fetch itself is a promise so it can be directly implemented as follows
+fetch('https://jsonplaceholder.typicode.com/todos/1')
+  .then(response => response.json())  // Convert response to JSON
+  .then(json => console.log(json))   // Log the fetched JSON data
+  .catch(error => console.log('Error fetching data:', error)); // Handle errors
+
+
+//Post request using promises.
+fetch('https://jsonplaceholder.typicode.com/todos/1', { 
+  method : 'POST', 
+
+  headers : { 
+    'Content-Type' : 'application/json'
+
+  }, 
+
+  body: JSON.stringify( {name: "Miraj", role:"Student"})
+
+})
+.then(response = response.json() ) //response is the raw HTTP response object from the fetch().
+.then(data => console.log(data)) //data is now the parsed JSON body of the response. It’s the result of response.json() from the previous step.
+.catch(error => console.log("Error Fetching the data", error))
+// error object => It’s an object automatically created by JavaScript when something goes wrong during a Promise execution. It’s not sent by the backend — it's generated in your frontend JS engine.
+
+// error object looks like the following
+// {
+//   name: "TypeError",
+//   message: "Failed to fetch",
+//   stack: "at ... line ..."
+// }
+
+
+
+// Each .then() is a separate step in the Promise chain — and each one receives the result of the previous one.
+</script> 
+  
+</body>
+</html>
+

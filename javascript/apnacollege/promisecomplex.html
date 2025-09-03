@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+  function getCheese() { 
+    return new Promise((resolve, reject) => { 
+      setTimeout(() => { 
+        const cheese = "🧀";
+        if (cheese) { 
+          console.log(`Here is your cheese: ${cheese}`);
+          resolve(cheese);
+        } else { 
+          reject("Sorry, no cheese for you");
+        }
+      }, 2000); 
+    });
+  }
+
+  function makeDough(cheese) {  
+    return new Promise((resolve, reject) => { 
+      setTimeout(() => { 
+        const dough = "🫓" + cheese;
+        if (dough) { 
+          console.log(`Here is your dough with cheese: ${dough}`);
+          resolve(dough);
+        } else { 
+          reject("Sorry, dough couldn't be made");
+        }
+      }, 2000);
+    });
+  }
+
+  function bakePizza(dough) { 
+    return new Promise((resolve, reject) => { 
+      setTimeout(() => { 
+        const pizza = "🍕" + dough;
+        if (pizza) { 
+          console.log(`Here is your pizza: ${pizza}`);
+          resolve(pizza);
+        } else { 
+          reject("Sorry, pizza couldn't be made");
+        }
+      }, 2000); // Missing timeout was added here
+    });
+  }
+
+
+
+getCheese() //returns a promise. resolved gets called - msg gets printed and cheese is passed to then
+  .then( (cheese) => makeDough(cheese) ) //function inside then gets executed with the parameter. makedough returns a promise again
+  .then( (dough) => bakePizza(dough))  //the full pizza is already made here
+  .then ( (pizza) => console.log('Process ended') ) //this kist prints the end of process
+  .catch( (error) => console.log(error)); 
+
+
+//longer version with return statements 
+getCheese()
+  .then((cheese) => {
+    return makeDough(cheese); // Returns a Promise, passing `dough` to the next `.then()`
+  })
+  .then((dough) => {
+    return bakePizza(dough); // Returns a Promise, passing `pizza` to the next `.then()`
+  })
+  .catch((error) => console.log(error));//this gets called if there is reject call in any of functions 
+  
+
+  </script>
+</body>
+</html>

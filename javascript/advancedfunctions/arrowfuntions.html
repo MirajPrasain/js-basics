@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+  
+    //single line statements 
+    const double = x => x * 2;
+    console.log(double)
+
+    const greet = () => "hello"; 
+    console.log(greet()); 
+
+
+    const addthem = (a,b) => a + b
+    console.log(addthem(4,2)) 
+
+    //Multi line statements
+    const multilinegreet = (name) => { 
+      console.log('Hello')
+      console.log(`How are you doing ${name}`) 
+    }
+    multilinegreet('Miraj')
+
+    //Using with objects. Dont use it, use shorthand methods instead 
+
+    const object = { 
+     // method: () => { }  XX
+
+     method(woman) { 
+      console.log(`Congratulations! you objectified a woman named ${woman}`)
+     }
+    }
+
+    object.method('Emily')
+    </script> 
+
+
+</body>
+</html>

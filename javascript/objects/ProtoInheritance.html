@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+
+  const woman = { 
+    trait : "annoying", 
+    act : "shout", 
+  }
+
+  const woman1  = { 
+    name : "dhusi", 
+    weight : 200, 
+  }
+
+  const woman2 =  { 
+    name : 'jhusi', 
+    weight : 40, 
+  } 
+
+  woman1.__proto__ = woman
+  woman2.__proto__ = woman
+
+
+  console.log(woman1.trait)  
+  console.log(woman2.act)
+
+
+  </script> 
+  
+</body>
+</html>

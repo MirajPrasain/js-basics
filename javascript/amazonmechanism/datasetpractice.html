@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button data-button-key = "1"> press </button>
+  <button data-button-key = "2"> useless </button> 
+
+  <script> 
+  const button = document.querySelectorAll("button") 
+  button.forEach( (thisbutton) => { 
+    if (thisbutton.dataset.buttonKey === "1")  {   //Convert cases button-key to buttonKey
+      thisbutton.addEventListener( "click", () => { 
+        alert("good job boy");
+      });
+    } 
+  });
+ 
+  </script> 
+
+</body>
+</html>
+

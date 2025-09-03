@@ -1,0 +1,10 @@
+.before-click{ 
+opacity: 0;
+}
+
+.after-click{ 
+  color: green;
+  opacity: 1;
+  transition:  opacity  0.2;
+}
+

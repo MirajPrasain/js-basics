@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+//   function getCheese() { 
+//     setTimeout( () => { 
+//       const cheese = "🧀"
+//       console.log('Here is cheese', cheese)
+//     }, 2000)
+//   }
+
+// getCheese() doesnt return anything (undefined)
+
+function getCheese(callback) {  //callback is not a keyword, it can be any name
+    setTimeout( () => { 
+      const cheese = "🧀"
+      console.log('here is your cheese', cheese)
+      callback(cheese) //the () after the callback immdietly calls the function, (IIFE) since it has parameter its written as (cheese)
+    }, 2000)
+    
+  }
+
+getCheese( (cheese) => { 
+   console.log('got my cheese', cheese)
+}) 
+
+function makeDough(cheese, callback) { 
+  setTimeout(() => { 
+    const dough = cheese + "🫓"
+    console.log('Here is your cheesy dough', dough )
+    callback(dough)
+  }, 2000)
+}
+
+makeDough( (cheese, dough) => { 
+  console.log('got your dough', dough)
+}
+
+//Preparing the pizza - example of call back hell
+getCheese((cheese) => { 
+  console.log('Got your cheese:', cheese);
+  makeDough(cheese, (dough) => {  // Callback for the dough
+    console.log('Got your dough:', dough);
+  });
+});
+
+  </script>
+  
+</body>
+</html>

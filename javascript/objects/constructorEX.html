@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+  function book_library(title,author,pages,read) { 
+    this.title = title;
+    this.author = author;
+    this.pages = pages;
+    this.read = read; 
+
+    this.info = function() {  //info is the name of the method
+      return `${this.title} by ${this.author}, ${this.pages} pages, ${this.read}`; 
+    }   
+    
+  }
+  //Declaring function outside using prototypes
+  book_library.prototype.readagain = function() { 
+    console.log('You have read this book again');
+
+  }
+
+  
+
+  book1 = new book_library('The Hobbit', 'J.R.R. Tolkien', 295, 'not read yet');
+  console.log(book1.info())
+  console.log(book1.readagain); //accessing the prototype method
+
+
+  function product(name, price) {
+      this.name = name; 
+      this.price = price; 
+
+      this.userreviwes = function() { 
+        console.log('people love this!'); 
+
+      this.userprice = () => { 
+        if (this.price >= 1000) { 
+          pricereaction = 'expensive' } 
+        else{ 
+          pricereaction = 'budget-friendly'
+        }
+        console.log(`People think this is ${pricereaction}`)
+      }
+      }
+    
+    } 
+
+    product1 = new product('iphone', 1200)
+    console.log(product1.name); 
+    console.log(product1.price);
+    product1.userreviwes(); 
+    product1.userprice();
+
+
+
+
+
+
+
+  </script>
+  
+</body>
+</html>

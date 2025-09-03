@@ -1,0 +1,90 @@
+.js-products-grid{ 
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+}
+
+.amazon-header { 
+  display: flex; 
+  justify-content: space-between; 
+}
+
+
+.amazon-logo-white{ 
+
+  height: 5px;
+  margin-top: 5px;
+}
+.amazon-mobile-logo {
+  display: block;
+  height: 35px;
+  margin-top: 5px;
+}
+
+.amazon-header { 
+  display: flex; 
+  justify-content: space-between;
+  align-items: center; 
+  height:70px;
+
+  position: fixed;
+  top: 0px; 
+  left: 0px; 
+  right:0px;
+
+  background-color: black;
+  
+
+}
+
+.amazon-header-left-section{ 
+  display: flex; 
+  align-items: center; 
+  justify-content:center;
+
+  width: 100px;
+}
+
+
+.amazon-logo{ 
+  height:30px; 
+  margin-left:10px;
+}
+
+.amazon-header-middle-section { 
+  display: flex; 
+  align-items: center; 
+  justify-content:center;
+
+  width:900px;
+}
+
+.search-bar { 
+  width:60%; 
+  height: 45px; 
+
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.search-button { 
+  height:52px; 
+
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+
+.amazon-header-right-section { 
+  display: flex; 
+  align-items: center; 
+  justify-content:center;
+
+  height:70px;
+
+}
+
+.cart-quantity.js-cart-quantity{ 
+  padding-right:50px;
+  padding-top:20px;
+  
+}

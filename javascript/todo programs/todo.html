@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>To Do List</h1>
+  <input placeholder = "Enter Task" class = "input"> 
+  <button class = "addbutton"> Add </button>
+  <button class = "showbutton"> Show </button> 
+
+  <script> 
+  taskarray = []
+  add_button = document.querySelector(".addbutton")
+  add_button.addEventListener("click", addtasktoarray)
+  
+
+  function addtasktoarray() { 
+    const task = document.querySelector(".input").value;
+    taskarray.push(task)
+
+    const thistask = document.createElement("p")
+    thistask.innerHTML = task;
+    document.body.appendChild(thistask);
+    document.querySelector(".input").value = " "
+  } 
+
+  inputelement = document.querySelector(".input")
+  inputelement.addEventListener("keydown", addbyenter) 
+
+    function addbyenter (event) { 
+      if (event.key === "Enter") { 
+        addtasktoarray() }      
+    }
+  
+      
+  </script> 
+
+
+</body>
+</html>

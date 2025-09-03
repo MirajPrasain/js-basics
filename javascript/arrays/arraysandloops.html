@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+
+<script> 
+fruits = ["apple", "banana", "mango", "pineapple"]
+
+ 
+for (let i=0; i < 4; i ++) { 
+  console.log(fruits[i]) 
+}
+
+fruits.forEach(fruit => console.log(fruit))
+
+
+fruits.push('peach')
+console.log(fruits) //adds to last like STACK
+fruits.pop()       //Removes from last like STACK
+console.log(fruits)
+
+
+fruits.unshift("Strawberry") //Adds to first QUEUE
+console.log(fruits)
+fruits.shift()
+fruits.shift() //removes from first DEQUEUE
+console.log(fruits)
+
+console.log(fruits.includes("pineapple"))
+
+
+
+</script> 
+
+</body>
+</html>

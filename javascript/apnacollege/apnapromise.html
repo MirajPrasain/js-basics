@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+  
+  let promise = new Promise( (resolve, reject) => { 
+    console.log('I am a promise') //Upto this line, promise is in pending state 
+    resolve('Promise fulfilled successfully')  //funct`ion passed as parameter with () calls the function immediately. resolve stores the message inside a
+    reject('Promise got rejected') //has no effect as the promise has already been fulfilled
+  })
+
+  //different promise use cases => see chat gpt
+
+  
+  </script>
+  
+</body>
+</html>

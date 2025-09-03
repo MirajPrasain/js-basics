@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //x^b
+    function derivativeexp(b) { 
+      if (b===0) { 
+        d = "1" 
+      }
+      else if (b === 1) { 
+        d = "x"
+      }
+    
+      else { 
+      d = `${b}x${b-1}`
+      } 
+    
+    
+    return d
+    } 
+       
+    
+    //x3 =  3 . x (3-1)
+    
+    //function derivativeval(b,m ) 
+  
+    console.log(derivativeexp(2))
+
+    function derivativeval(b,m) { 
+
+      d  = b * (m**(b-1))
+      
+      return d
+    }
+    
+ 
+    </script> 
+    
+    
+</body>
+</html>
+

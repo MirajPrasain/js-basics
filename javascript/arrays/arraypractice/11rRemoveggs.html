@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+  let result = []
+    function removeEggs(foods) {
+      for (let i=0; i< foods.length;  i++) { 
+        if (foods[i] != "egg" ) { 
+          result.push(foods[i])
+        }   
+        else { 
+          continue 
+        }
+          
+      
+      }
+      return result 
+    }
+
+
+
+    outputarray = removeEggs(['egg', 'apple', 'egg', 'egg','ham'])
+    console.log(outputarray)
+    
+
+
+  </script> 
+
+</body>
+</html>

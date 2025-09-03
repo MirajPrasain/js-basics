@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+  function getCheese() { 
+    return new Promise( (resolve, reject) => {
+      setTimeout( () => { 
+        const cheese = "" //set to empty string for reject condition 
+        if (cheese) { 
+          resolve(`Here is your cheese ${cheese}`) //use docstring as separating cheese with comma results in 2 parameters to be passed to message resulting in error
+        }
+
+        else {
+          reject('Sorry, no cheese for you')
+        }
+      
+      } , 2000) 
+
+    } )
+  }
+    
+const getCheesePromise = getCheese()
+
+  getCheesePromise
+  .then( (message) => { 
+    console.log(message); 
+    // console.log('Got your cheese',cheese ) -> this results in an error because cheese is defined inside the settimeout and is undefined. you have to split the string for the emoji
+  })
+  .catch( (error) => {
+    console.log(error); 
+    // console.log(`Didn't get your cheese , The Chef said ${error}`) -> this works fine because there is no local cheese variable to be passed
+  })
+
+  //to pass the cheese return message object 
+
+
+
+  //async and await - better than promises 
+  </script>
+  
+</body>
+</html>

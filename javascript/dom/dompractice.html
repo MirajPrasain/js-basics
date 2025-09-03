@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input placeholder = "Enter task" class ="inputsection"> 
+
+  <button class = "addtask">Add task</button>
+
+  <ul class="task-list">
+  </ul>
+
+  <script> 
+  const addbutton = document.querySelector(".addtask"); 
+  addbutton.addEventListener("click", additemtolist); 
+  
+  function additemtolist() { 
+    inputcontent = document.querySelector(".inputsection").value;
+    if (inputcontent === "") { 
+      alert("input section is empty");
+    }
+
+    else { 
+      newitem = document.createElement("li"); 
+      newitem.textContent = inputcontent;
+      document.querySelector(".task-list").appendChild(newitem);
+      
+    }
+
+  }
+
+  </script> 
+    
+
+
+</body>
+</html>

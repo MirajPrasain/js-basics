@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p class = "hi">Hello people</p>
+  <p class = "hi">Welcome People</p> 
+  <p id = "bye">Bye people</p> 
+  <p class = "gbye"> Goodbye people</p>
+
+
+  <script>
+    const element1 = document.getElementsByClassName("hi")[0] //without, [0 this returns an array like structure of all the elements with the class name of hi. in this case, [0] is used to retrieve the first element
+    const element2 = document.getElementById("bye")
+    const element3 = document.querySelector(".gbye")  //Dont forget . while using querySelector
+
+    console.log(element1)
+    console.log(element2)
+    console.log(element3)
+
+  </script> 
+
+</body>
+
+
+</html>
+

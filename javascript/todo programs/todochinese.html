@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel = "stylesheet" href = "cssfile.css"> 
+  <title>Document</title>
+</head>
+<body>
+  <h1>To Do List</h1>
+  <input placeholder = "Enter Task" class = "input"> 
+  <button class = "add" onclick =  "AddTasktoArray()"> Add </button>
+  <button class = "show"> Show </button> 
+  <div class = "js-todo-list"></div>
+  
+  <script> 
+  const todoList = ['make dinner', 'wash dishes']
+
+  const addbutton = document.querySelector(".add")
+  function renderTodolist() { 
+    let todoListHTML = ''; 
+
+    for(let i = 0; i <todoList.length; i++) { 
+    const todo = todoList[i]; 
+    const html = `<p>${todo}</p>`; //generating html 
+    todoListHTML += html
+  }
+  console.log(todoListHTML)
+  document.querySelector('.js-todo-list').innerHTML = todoListHTML; 
+
+  }
+
+  function AddTasktoArray() { 
+    task = document.querySelector(".input").value; 
+    taskarray.push(task); 
+    //console.log(taskarray)
+
+    renderTodolist()
+  } 
+
+
+  </script> 
+
+</body>
+</html>

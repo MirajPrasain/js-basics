@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>  
+  
+  function removeEggsfromLast(foods) { 
+    let result = []
+    let eggcount = 0 
+    foods.reverse() //ham egg egg apple egg
+    for (let i = 0; i< foods.length; i++)
+    { 
+      if (foods[i] === 'egg') 
+        { 
+        
+          if (eggcount < 2 ) 
+          { 
+            eggcount += 1;
+            continue;
+          } 
+
+          else { 
+          result.push(foods[i]);
+          }
+      }
+     else 
+        { 
+      result.push(foods[i]);
+        }
+   } 
+
+  return result.reverse()
+  
+
+
+} 
+
+
+
+console.log(removeEggsfromLast(['hams', 'eggs', 'egg', 'apple', 'egg', 'egg', 'ham' ]))
+      
+  
+
+  
+    
+  
+
+
+
+
+  console.log(removeEggsfromLast(['egg', 'apple', 'egg', 'egg', 'ham']))
+  </script>
+  
+</body>
+</html>

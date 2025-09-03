@@ -1,0 +1,24 @@
+<script> 
+let score  =  JSON.parse(localStorage.getItem('jsonscore')) 
+    
+if (score === null) { //or if (!score)or {     //Giving default score as 0 if score is empty/null 
+    score = { 
+        wins: 0, 
+        losses: 0, 
+        ties: 0, 
+    }
+ }
+
+</script> 
+
+//The above code can also be written as follows 
+
+<script> 
+
+let scoree = JSON.parse(localStorage.getITEM('jsonscoree')) || {   //if left side is false, execute right side
+  wins: 0, 
+  losses: 0, 
+  ties: 0
+}
+
+

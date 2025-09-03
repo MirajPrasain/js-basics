@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+</head>
+<body>
+  <p> Hello World </p>
+  <p> Bye world </p>
+  <script> 
+  fruits = ['apple',  'banana', 'mango']
+//1.)Printing items & index  
+//Normal functions 
+  fruits.forEach(function(fruit, index) { 
+  console.log(`${index} : ${fruit}`)
+})
+
+ 
+ //Arrow Functions 
+  fruits.forEach((fruit,index) => { 
+    console.log(`${index} : ${fruit}`)
+  })
+
+  //Incrementing/Modifying variables
+
+  let num_fruits = 0; 
+  fruits.forEach((fruit) => { 
+    num_fruits +=  1
+  })
+
+  console.log(num_fruits)
+
+  //Modifying object variables
+
+  const array = [ //object is an array 
+    {name: "miraj", started:true},  //properties of an object with no name, 
+    {name: "Ash", started: false}
+];
+
+  array.forEach( (variable) => {  
+        variable.started = true } )
+
+  console.log(array[1].started)
+
+
+  const elementarray= document.querySelectorAll("p") 
+
+
+  elementarray.forEach( (element) =>  {
+    element.style.color = "green";  
+  })
+
+
+
+  
+
+
+
+
+  //Modifying dom element 
+
+  
+  
+  </script> 
+
+
+
+
+  
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html> <head> 
+  <title> Functions practice </title>
+  </head>
+
+<body> 
+  <script>
+    function function1() { 
+    console.log(2+2)
+    console.log('hello world')
+    }
+
+    function1()
+
+    function function2(income, taxpercent) { 
+      netamount = income + (taxpercent/100) * income 
+      console.log(`Your amount after taxt is ${netamount}`)
+
+    }
+
+    function2(35000, 3)
+
+    function function3(costprice, sellingprice) { 
+      if (costprice > sellingprice) { 
+        console.log('You faced a Loss of: ');
+        difference = costprice - sellingprice; 
+      }
+      else if (sellingprice > costprice) { 
+        console.log('You had a Profit of:'); 
+        difference = sellingprice - costprice; 
+      } 
+      else{ 
+        difference = 0;
+        console.log('You have no profit or loss'); 
+      }
+
+      return difference; 
+    } 
+
+    console.log(function3(4000,5000))
+
+  </script>
+
+
+  

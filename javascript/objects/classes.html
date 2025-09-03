@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+
+  class toyota_cars{ 
+
+    constructor(name, weight, speed ) { 
+      this.name = name; 
+      this.weight = weight; 
+      this.speed = speed
+    }
+
+    set_fuel(fueltype) { 
+      this.fueltype = fueltype
+    }
+
+    displayinfo() { 
+      console.log(`This is Toyota ${this.name}, it reaches a top speed of ${this.speed} while weighing ${this.weight} kgs. Good news, we have it on ${this.fueltype} variant`)
+    }
+
+  }
+
+  car1 = new toyota_cars('fortuner', 2000, 250)  //obj1 = new class(p1,p2,p3)
+  car1.set_fuel("Petrol") //obj1.setfuel(arg)
+  car1.displayinfo() //obj1.displayinfo()
+
+
+  </script>
+</body>
+</html>

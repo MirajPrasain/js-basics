@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button class = "msg">Click to get message</button>
+
+  <script> 
+  let thisElement = document.getElementsByClassName("msg")[0];  // ("msg"[0]) returns 'm'
+  console.log(thisElement)
+  thisElement.addEventListener("click", displaymessage);   //dont write brackets in function displaymessage() --> X 
+  
+  function displaymessage() { 
+    alert("Hello user")
+  }
+  
+  </script> 
+  
+</body>
+</html>

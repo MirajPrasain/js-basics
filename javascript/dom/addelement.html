@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<!-- using querysleelctor, you have to make an html element first, then edit it in js  -->
+<p class = "greet"> </p>
+
+
+
+<script> 
+    //This will update without printing again and again 
+    let element1 = document.querySelector(".greet")
+    element1.innerText = "Hello user" 
+
+    //Using createElement, you can create everyting usings js. This will print again and again
+    
+    const element2 = document.createElement("p") //Create a P tag element and store in element2
+    element2.textContent = "Bye user" //add innertext content
+    document.body.appendChild(element2)
+
+
+</script> 
+
+  
+
+</body>
+</html>

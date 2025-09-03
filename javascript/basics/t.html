@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Favourite Movie Franchise</h1>
+
+  <ul class = "thislist">
+    <li>The Matrix</li>
+    <li>Star Wars</li>
+    <li>Harry Potter</li>
+    <li>Lord of the Rings</li> 
+
+  </ul>
+
+  <input placeholder = "Enter movie" class = "inputsection" > 
+  <button class = "add">Add</button>
+  <button class = "remove">Remove </button> 
+
+  <script>
+  addbutton = document.querySelector(".add")
+  addbutton.addEventListener("click", addmovie)
+
+  removebutton = document.querySelector(".remove")
+  removebutton.addEventListener("click", removemovie)
+
+
+ 
+  function addmovie() { 
+
+    inputval = document.querySelector(".inputsection").value; 
+    
+    if (inputval === "" || inputval === " " ) { 
+      alert("Can't add empty string"); } 
+    else { 
+      newlistitem = document.createElement("li"); 
+      newlistitem.innerHTML = inputval;
+      document.querySelector("ul").appendChild(newlistitem);
+
+
+    }
+    document.querySelector(".inputsection").value = " "
+
+  }
+
+  function removemovie() { 
+    lastelement = document.querySelector("ul").lastElementChild;
+    lastelement.remove()
+
+
+  }
+
+
+
+  </script> 
+
+
+
+  
+</body>
+</html>

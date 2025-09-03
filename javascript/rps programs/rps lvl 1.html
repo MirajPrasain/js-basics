@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p>Welcome to this game</p> 
+
+  <button class = "rockbutton" onclick = "alert(playgame('rock')); "> 
+    rock
+  </button>
+
+  <button class = "paperbutton" onclick = "alert(playgame('paper'))" > 
+    paper
+  </button>
+
+  <button class = "scissorbutton" onclick = "alert(playgame('scissors'))"> 
+    scissors
+  </button>
+
+<script>
+  const score = { 
+    wins:0, 
+    loss:0, 
+    draw:0 
+
+  }
+
+    function playgame(usermove) {
+      const computer_move = computerpick(); 
+
+      let result  = "" 
+
+      if (usermove === "rock")  { 
+        if (computer_move === "scissors") { 
+          result = "Computer picked Scissors, You win" }
+          score.wins += 1  
+        if (computer_move === "paper") { 
+          result = "Computer picked paper, You lose" }
+          score.loss += 1
+        if (computer_move === "rock") { 
+          score.draw += 1
+          result = "Computer picked Rock, Tie" }
+      }
+      
+      if (usermove === "paper") { 
+        if (computer_move === "rock") { 
+          result = "Computer picked rock You Win" } 
+          score.wins += 1
+        if (computer_move === "scissors") { 
+          score.loss += 1
+          result = "Computer picked rock, You Lose" } 
+        if (computer_move === "paper") { 
+          score.draw += 1
+          result = "Computer picked paper, Tie" 
+        }
+      }
+
+      if (usermove === "scissors") { 
+        if (computer_move === "paper") { 
+          result = "Computer picked paper, You win" }
+          score.wins += 1
+        if (computer_move === "rock") { 
+          result = "Computer picked rock, You Lose" } 
+          score.loss += 1
+        if (computer_move === "scissors") { 
+          score.draw += 1
+          result = "Computer picked scissors, Tie"}
+    }
+
+    return result
+
+    }
+      
+    
+          
+    function computerpick(){    
+        random_number = Math.random(); 
+
+        let computerMove = ''; 
+
+        if (random_number >= 0 && random_number < 1/3) { 
+          computerMove = 'rock'; } 
+
+        else if (random_number >=1/3 && random_number <2/3) { 
+          computerMove = 'paper'; }
+
+        else if(random_number >= 2/3 && random_number < 1) { 
+          computerMove = 'scissors'; }
+        
+    return computerMove;
+     
+    }
+      
+</script>
+</body>
+</html>

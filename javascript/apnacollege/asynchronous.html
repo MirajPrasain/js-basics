@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <script>
+    function getData(dataID) { 
+      setTimeout( () => { 
+      console.log(dataID, 'this data' ) }, 2000) 
+    }
+
+
+    getData(1)
+    getData(2)
+    getData(3)
+
+
+    for (i=0; i <= 3; i++) { 
+      setTimeout(getData(i), 1000)
+    } //All 3 data gets printed at once, not one after the another. 
+
+
+    //Printing them one after another = use callback function ==> causes callback hell. try yourself 
+    //Then, convert it to a promise code.
+
+  </script>
+  
+</body>
+</html>

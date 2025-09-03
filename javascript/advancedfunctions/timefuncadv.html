@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webpage</title>
+</head>
+<body>
+  <script>
+    // Variable to keep track of the current title state
+    let isVirusAlert = true;
+
+    // Function to alternate the title
+    function changetitle() {
+      if (isVirusAlert) {
+        document.title = "Virus alert(4)";
+      } else {
+        document.title = "Safe Webpage";
+      }
+      // change state fro true to false, and vice verca, everytime this function is called using setInterval
+      isVirusAlert = !isVirusAlert;
+    }
+
+    // Call changetitle every 1 second
+    setInterval(changetitle, 1000);
+  </script>
+</body>
+</html>

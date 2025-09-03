@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script> 
+//EXAMPLE 1
+//Instead of creating a promise constructor and assgining it into a variable, we are creating a function and returning the promise object 
+function promiseFunction() { 
+  return new Promise( (resolve, reject) => { //resolve and reject are parameters here
+    let success = true; 
+    if (success) { 
+      resolve('Promise has been fulfilled') //resolve is finally called as a function 
+    }
+
+    else { 
+      reject('Promise has been rejected')
+    }
+
+  })
+
+}
+
+//Now, were storing promise object the in a variabe
+promise = promiseFunction()
+promise.then((result) => console.log(result))  //brackets are optional if there is a single parameter. 
+
+
+//Example 2
+//Here, the function doesn't have a name so it's an arrow function
+const getPromise = () => { 
+      return new Promise((resolve,  reject) => { 
+        console.log('I am a promise')
+        resolve("promise fulfillment success") //returns/stores/passes value to function.then
+      })
+    }
+
+    
+//Practice Question:
+// Write a function called checkNumber that returns a Promise.
+
+// If the given number is even, the promise should resolve with the message "The number is even."
+// If the given number is odd, the promise should reject with the message "The number is odd."
+// Use the function to check both an even and an odd number, and handle the resolved and rejected cases accordingly.
+
+function checkNumber(number) { 
+  return new Promise( (resolve, reject ) => {  //Promise has been creaeted and it is in pending state
+    
+    if ( number % 2 === 0  ) {   // if this condition
+      resolve(`The number ${number} is even`) } //promise becomes fulfllled state, resolve is called - it's argument is passed to .then
+    else  { 
+      reject(`The number ${number} is odd`) }//preomise becomes rejected state
+
+    })
+} 
+
+let mathPromise = checkNumber(4); //creating an instance/object 
+
+mathPromise
+.then((resolve_message) => {console.log(resolve_message)}) //the argument of resolve is passed as paremeter inside then's callbackfuntion  & is printed
+.catch((reject_message) => { console.log(reject_message) }) 
+
+//Creating another instance that asks for user input
+let mathPromiseInput = checkNumber(parseInt(prompt("Enter a number")))
+mathPromiseInput
+.then((resolve_message) => {console.log(resolve_message)}) //the argument of resolve is passed as paremeter inside then's callbackfuntion  & is printed
+.catch((reject_message) => { console.log(reject_message) }) 
+
+
+//Example4
+
+const ticket = new Promise( function(resolve,reject)  { 
+  const isboarded = false
+  if (isboarded) { 
+    resolve('You are in the flight')
+  }
+  else { 
+    reject('You are not in the flight')
+  }
+ }) 
+
+ ticket
+ .then( (message) => { console.log('Wohoo!', message) }  )
+ .catch ((message) => { console.log('Oh no!', message) } )
+ .finally(() => { console.log("Thank you for flying (or not flying lol ) with us")} ) //this line will always be executed
+ 
+</script>
+</body>
+</html>

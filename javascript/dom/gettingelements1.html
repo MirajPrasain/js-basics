@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+<head> 
+  <title>Hello</title>
+</head>
+
+<body> 
+  <button> Hello World </button>
+
+  <button class = "button2">Bye World</button>
+
+  <button class = "button3">See you World</button>
+
+  <script>
+    document.title = "Bye Bye" //Changes title 
+
+    console.log(document.body)  //Prints the entire body
+
+    console.log(document.querySelector('button'))  //Selects first button by defaut 
+
+    console.log(document.querySelector('.button2'))  //To select second, add class name Dont forget period while selecting by class name 
+
+    const third_button = document.querySelector('.button3') //Selecting a button and storing it in a variable 
+    console.log(third_button)
+    thirdbutton.innrHTML = "byeee"  // changing the contents of the content stored in the variable
+
+    console.log(document.querySelector('.button2').innerText = "GoodBye World") //Selecting button and changing inner text  
+    
+    </script> 
+
+</body>
+
+
+

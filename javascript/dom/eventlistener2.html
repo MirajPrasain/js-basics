@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input class ="enterprice" placeholder="Enter price"> 
+
+  <script>
+    inputelement = document.querySelector(".enterprice")
+    inputelement.addEventListener("keydown", recordkey) 
+    
+    function recordkey(event) { 
+      if (event.key === "Enter") {   //3 equals are used when comparison 
+      
+        newelement = document.createElement("p")
+        newelement.innerHTML = "Enter key has been pressed by the user"
+        document.body.appendChild(newelement)
+        
+      }
+    }; 
+
+    // If you're trying to append elements, access visual parts of the page, or manipulate content, you're usually working with document.body. use document.body. and append child as its being added inside the <body> exclusively
+
+
+    //if you're trying to extract element, use document. directly, as it searches through head and body, i.e entire html document
+ 
+  </script>
+</body>
+</html>
+
